@@ -1,0 +1,9 @@
+.vscode/
+
+*.exe
+
+out/
+bin/
+
+.DS_Store
+*.dSYM/
